@@ -1023,8 +1023,10 @@ input.tot-val:not([readonly]){background:#FFF9C4;border:1.5px solid var(--mauve)
     <!-- Narasi -->
     <div class="l-sec"><span>Gambaran Hasil</span><div class="l-secl"></div></div>
     <div style="margin:0 44px 0 52px;background:white;border:1px solid var(--rule);border-left:3px solid var(--mauve);border-radius:0 5px 5px 0;padding:13px 16px">
-      <div style="font-family:'Cormorant Garamond',serif;font-size:12px;font-weight:500;font-style:italic;color:var(--mauve-d);margin-bottom:5px">Profil Kesiapan Sekolah</div>
-      <div id="nstl-narasi" style="font-size:10px;color:var(--ink-m);line-height:1.75;font-weight:300">—</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:12px;font-weight:500;font-style:italic;color:var(--mauve-d);margin-bottom:5px;display:flex;align-items:center;gap:8px">Profil Kesiapan Sekolah
+        <button type="button" class="edit-reset-btn" onclick="nstResetField('narasi')" title="Reset ke teks otomatis">↺ reset</button>
+      </div>
+      <div id="nstl-narasi" class="editable-txt" contenteditable="true" oninput="nstMarkEdited('narasi')" style="font-size:10px;color:var(--ink-m);line-height:1.75;font-weight:300">—</div>
     </div>
 
     <div style="height:12px"></div>
@@ -1033,20 +1035,28 @@ input.tot-val:not([readonly]){background:#FFF9C4;border:1.5px solid var(--mauve)
     <div class="l-sec"><span>Rekomendasi</span><div class="l-secl"></div></div>
     <div class="l-rg">
       <div style="border:1px solid var(--rule);border-radius:6px;padding:11px 13px;border-top:3px solid var(--mauve)">
-        <div style="font-family:'DM Mono',monospace;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mauve);margin-bottom:6px;margin-top:2px">💡 Kekuatan</div>
-        <div id="nstl-kekuatan" style="font-size:9.5px;color:var(--ink-m);line-height:1.7;font-weight:300">—</div>
+        <div style="font-family:'DM Mono',monospace;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mauve);margin-bottom:6px;margin-top:2px;display:flex;align-items:center;gap:6px">💡 Kekuatan
+          <button type="button" class="edit-reset-btn" onclick="nstResetField('kekuatan')" title="Reset ke teks otomatis">↺</button>
+        </div>
+        <div id="nstl-kekuatan" class="editable-txt" contenteditable="true" oninput="nstMarkEdited('kekuatan')" style="font-size:9.5px;color:var(--ink-m);line-height:1.7;font-weight:300">—</div>
       </div>
       <div style="border:1px solid var(--rule);border-radius:6px;padding:11px 13px;border-top:3px solid #7B9EC0">
-        <div style="font-family:'DM Mono',monospace;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#3A6894;margin-bottom:6px;margin-top:2px">📚 Perlu Dukungan</div>
-        <div id="nstl-support" style="font-size:9.5px;color:var(--ink-m);line-height:1.7;font-weight:300">—</div>
+        <div style="font-family:'DM Mono',monospace;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#3A6894;margin-bottom:6px;margin-top:2px;display:flex;align-items:center;gap:6px">📚 Perlu Dukungan
+          <button type="button" class="edit-reset-btn" onclick="nstResetField('support')" title="Reset ke teks otomatis">↺</button>
+        </div>
+        <div id="nstl-support" class="editable-txt" contenteditable="true" oninput="nstMarkEdited('support')" style="font-size:9.5px;color:var(--ink-m);line-height:1.7;font-weight:300">—</div>
       </div>
       <div style="border:1px solid var(--rule);border-radius:6px;padding:11px 13px;border-top:3px solid #85B89A">
-        <div style="font-family:'DM Mono',monospace;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#3A7055;margin-bottom:6px;margin-top:2px">🎓 Saran Guru</div>
-        <div id="nstl-guru" style="font-size:9.5px;color:var(--ink-m);line-height:1.7;font-weight:300">—</div>
+        <div style="font-family:'DM Mono',monospace;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#3A7055;margin-bottom:6px;margin-top:2px;display:flex;align-items:center;gap:6px">🎓 Saran Guru
+          <button type="button" class="edit-reset-btn" onclick="nstResetField('guru')" title="Reset ke teks otomatis">↺</button>
+        </div>
+        <div id="nstl-guru" class="editable-txt" contenteditable="true" oninput="nstMarkEdited('guru')" style="font-size:9.5px;color:var(--ink-m);line-height:1.7;font-weight:300">—</div>
       </div>
       <div style="border:1px solid var(--rule);border-radius:6px;padding:11px 13px;border-top:3px solid #C4977A">
-        <div style="font-family:'DM Mono',monospace;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7A5230;margin-bottom:6px;margin-top:2px">👨‍👩‍👧 Untuk Orang Tua</div>
-        <div id="nstl-ortu" style="font-size:9.5px;color:var(--ink-m);line-height:1.7;font-weight:300">—</div>
+        <div style="font-family:'DM Mono',monospace;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7A5230;margin-bottom:6px;margin-top:2px;display:flex;align-items:center;gap:6px">👨‍👩‍👧 Untuk Orang Tua
+          <button type="button" class="edit-reset-btn" onclick="nstResetField('ortu')" title="Reset ke teks otomatis">↺</button>
+        </div>
+        <div id="nstl-ortu" class="editable-txt" contenteditable="true" oninput="nstMarkEdited('ortu')" style="font-size:9.5px;color:var(--ink-m);line-height:1.7;font-weight:300">—</div>
       </div>
     </div>
 
@@ -2988,10 +2998,12 @@ function buildNSTReport() {
     row.style.background = isActive ? (kt.cls==='lu'?'#EAF5EE':kt.cls==='cu'?'#FBF4EA':'#FAEAEA') : 'white';
   });
 
-  // Narasi otomatis
-  const kuat   = h.hasil.filter(s=>s.skala>=13).map(s=>s.aspek);
-  const cukup  = h.hasil.filter(s=>s.skala>=9&&s.skala<=12).map(s=>s.aspek);
-  const lemah  = h.hasil.filter(s=>s.skala<=8).map(s=>s.aspek);
+  // Narasi otomatis — subtes X (Menggambar Orang, kode nst10) SENGAJA tidak
+  // diikutkan dalam Gambaran Hasil & Rekomendasi (tetap tampil di tabel profil).
+  const hasilNarasi = h.hasil.filter(s => s.kode !== 'nst10');
+  const kuat   = hasilNarasi.filter(s=>s.skala>=13).map(s=>s.aspek);
+  const cukup  = hasilNarasi.filter(s=>s.skala>=9&&s.skala<=12).map(s=>s.aspek);
+  const lemah  = hasilNarasi.filter(s=>s.skala<=8).map(s=>s.aspek);
 
   const baikStr  = kuat.length  ? kuat.join(', ')  : null;
   const cukupStr = cukup.length ? cukup.join(', ') : null;
@@ -3005,32 +3017,62 @@ function buildNSTReport() {
     + `Meskipun secara umum Ananda ${nama} sudah tergolong ${kt.kat.toLowerCase()} dalam belajar di tingkat dasar, `
     + `kemampuan-kemampuan ini masih dapat berkembang lebih baik lagi tentunya dengan bimbingan dan arahan orang tua dan guru.`;
 
-  document.getElementById('nstl-narasi').innerHTML = narasi;
+  nstSetOrKeep('nstl-narasi', 'narasi', narasi);
 
   // Rekomendasi (pakai baikStr/lemahStr yang sudah dideklarasikan di atas)
   const kuatStr2 = kuat.length ? kuat.join(', ') : 'perlu eksplorasi lebih lanjut';
   const lemahStr2 = lemah.length ? lemah.join(', ') : 'kemampuan secara umum masih berkembang';
 
-  document.getElementById('nstl-kekuatan').innerHTML =
+  nstSetOrKeep('nstl-kekuatan', 'kekuatan',
     `${nama} menunjukkan kemampuan yang baik pada aspek <em>${kuatStr2}</em>. `
-    + `Potensi ini dapat terus dikembangkan melalui kegiatan bermain edukatif yang sesuai usia.`;
+    + `Potensi ini dapat terus dikembangkan melalui kegiatan bermain edukatif yang sesuai usia.`);
 
-  document.getElementById('nstl-support').innerHTML =
+  nstSetOrKeep('nstl-support', 'support',
     `Stimulasi tambahan disarankan pada aspek <em>${lemahStr2}</em>. `
-    + `Kegiatan seperti mewarnai, menggunting, puzzle, dan bercerita dapat membantu memperkuat area ini.`;
+    + `Kegiatan seperti mewarnai, menggunting, puzzle, dan bercerita dapat membantu memperkuat area ini.`);
 
-  document.getElementById('nstl-guru').innerHTML =
+  nstSetOrKeep('nstl-guru', 'guru',
     `Perhatikan gaya belajar ${nama} di kelas. `
     + (h.hasil.find(s=>s.kode==='nst6'&&s.skala&&s.skala<=3)
       ? `Konsentrasi ${nama} perlu didukung dengan lingkungan belajar yang lebih terstruktur dan waktu istirahat yang cukup. `
       : `${nama} cenderung mampu mengikuti instruksi kelas dengan baik. `)
-    + `Gunakan media visual dan kegiatan hands-on untuk mengoptimalkan penyerapan materi.`;
+    + `Gunakan media visual dan kegiatan hands-on untuk mengoptimalkan penyerapan materi.`);
 
-  document.getElementById('nstl-ortu').innerHTML =
+  nstSetOrKeep('nstl-ortu', 'ortu',
     `Di rumah, orang tua dapat membantu dengan rutin meluangkan waktu untuk kegiatan membaca bersama, `
     + `menggambar, dan permainan yang melatih kemampuan mengamati. `
     + (lemah.length ? `Fokus pada latihan ${lemah[0]} akan sangat membantu perkembangan ${nama}. ` : '')
-    + `Konsistensi dan kesabaran adalah kunci utama dalam mendukung kesiapan bersekolah.`;
+    + `Konsistensi dan kesabaran adalah kunci utama dalam mendukung kesiapan bersekolah.`);
+}
+
+// ── Edit narasi manual NST (sama pola dengan Big Five / Gaya Belajar) ────
+let nstEdited = {narasi:false, kekuatan:false, support:false, guru:false, ortu:false};
+const NST_FIELD_ELID = {narasi:'nstl-narasi', kekuatan:'nstl-kekuatan', support:'nstl-support', guru:'nstl-guru', ortu:'nstl-ortu'};
+
+function nstMarkEdited(key){ nstEdited[key] = true; }
+
+function nstResetField(key){
+  nstEdited[key] = false;
+  const el = document.getElementById(NST_FIELD_ELID[key]);
+  if (el) delete el.dataset.loaded;
+  buildNSTReport();
+}
+
+// Isi elemen dengan teks HASIL GENERATE, KECUALI field itu sedang berstatus
+// "edited" (baik karena user ketik manual, maupun baru dimuat dari data
+// tersimpan lewat cetIsiFrmNST) — supaya teks yang sudah diedit tidak tertimpa.
+function nstSetOrKeep(elId, key, generatedHtml){
+  const el = document.getElementById(elId);
+  if (!el) return;
+  if (nstEdited[key]) {
+    if (window._nstNarasiTersimpan && window._nstNarasiTersimpan[key] && !el.dataset.loaded) {
+      el.innerHTML = window._nstNarasiTersimpan[key];
+      el.dataset.loaded = '1';
+    }
+    // kalau tidak ada data tersimpan tapi sudah edited (user sedang mengetik), biarkan apa adanya
+  } else {
+    el.innerHTML = generatedHtml;
+  }
 }
 
 // ── NST SAVE MODAL ──────────────────────────────────────────────
@@ -3083,6 +3125,16 @@ async function saveNSTToSheets() {
   const rawArr  = (h.hasil||[]).map(s => s.raw   || 0);
   const skaArr  = (h.hasil||[]).map(s => s.skala || 0);
 
+  // Teks narasi & rekomendasi — ambil dari DOM (menampung hasil edit manual,
+  // sama seperti pola Big Five/Gaya Belajar). buildNSTReport() dipastikan
+  // sudah dipanggil sebelumnya oleh openNSTSaveModal().
+  const getTxt = id => document.getElementById(id)?.innerHTML || '';
+  const teksNarasi   = getTxt('nstl-narasi');
+  const teksKekuatan = getTxt('nstl-kekuatan');
+  const teksSupport  = getTxt('nstl-support');
+  const teksGuru     = getTxt('nstl-guru');
+  const teksOrtu     = getTxt('nstl-ortu');
+
   // ── Standard headers & values ──────────────────────────────
   // Catatan: urutan array headers/values di bawah TIDAK HARUS sama persis dengan
   // urutan kolom di sheet — Apps Script (doPost versi terbaru) memetakan tiap
@@ -3095,7 +3147,8 @@ async function saveNSTToSheets() {
     'raw_nst6','raw_nst7','raw_nst8','raw_nst9','raw_nst10',
     'skala_nst1','skala_nst2','skala_nst3','skala_nst4','skala_nst5',
     'skala_nst6','skala_nst7','skala_nst8','skala_nst9','skala_nst10',
-    'total_raw','score_kematangan','mean_score','kategori','kesimpulan'
+    'total_raw','score_kematangan','mean_score','kategori','kesimpulan',
+    'narasi','kekuatan','support','saran_guru','saran_ortu'
   ];
 
   // ── Mode update (Edit Data) vs simpan baru ─────────────────
@@ -3111,7 +3164,8 @@ async function saveNSTToSheets() {
     h.scoreKematangan||h.totalSkala||0,
     h.mean||'—',
     kt.kat||'—',
-    kt.label||'—'
+    kt.label||'—',
+    teksNarasi, teksKekuatan, teksSupport, teksGuru, teksOrtu
   ];
 
   // ── UI feedback ────────────────────────────────────────────
@@ -3984,6 +4038,24 @@ function cetIsiFrmNST(row) {
     sv(`nst${k}-raw`, String(parseInt(row[`raw_nst${k}`]) || 0));
   }
 
+  // Muat teks narasi/rekomendasi yang sudah pernah diedit & tersimpan (kalau
+  // ada) — dipakai oleh nstSetOrKeep() saat buildNSTReport() berikutnya
+  // dipanggil, supaya tidak tertimpa teks auto-generate.
+  nstEdited = {narasi:false, kekuatan:false, support:false, guru:false, ortu:false};
+  ['nstl-narasi','nstl-kekuatan','nstl-support','nstl-guru','nstl-ortu'].forEach(id=>{
+    const el = document.getElementById(id); if (el) delete el.dataset.loaded;
+  });
+  window._nstNarasiTersimpan = {
+    narasi:   row.narasi   || '',
+    kekuatan: row.kekuatan || '',
+    support:  row.support  || '',
+    guru:     row.saran_guru || '',
+    ortu:     row.saran_ortu || '',
+  };
+  Object.keys(window._nstNarasiTersimpan).forEach(k=>{
+    if (window._nstNarasiTersimpan[k]) nstEdited[k] = true;
+  });
+
   // Hitung ulang agar window._nstHasil terisi sebelum buildNSTReport dipanggil
   nstCalc();
 }
@@ -4194,6 +4266,11 @@ function bersihkanSkorNST() {
   document.getElementById('nst-score-tabel').textContent = '0';
   document.getElementById('nst-total').textContent = '0';
   window._nstHasil = null;
+  window._nstNarasiTersimpan = null;
+  nstEdited = {narasi:false, kekuatan:false, support:false, guru:false, ortu:false};
+  ['nstl-narasi','nstl-kekuatan','nstl-support','nstl-guru','nstl-ortu'].forEach(id=>{
+    const el = document.getElementById(id); if (el) { delete el.dataset.loaded; el.innerHTML='—'; }
+  });
 
   showFormToast('✅ Skor NST berhasil dibersihkan.');
 }
